@@ -8,6 +8,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/Geistica/geistica.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-geistica-github-io-dark.svg"><img src="assets/project-geistica-github-io-light.svg" width="49%" alt="geistica.github.io"></picture></a>&nbsp;<a href="https://github.com/Geistica/Mutli-Tool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mutli-tool-dark.svg"><img src="assets/project-mutli-tool-light.svg" width="49%" alt="Mutli-Tool"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

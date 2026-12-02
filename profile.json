@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "Geistica",
-  "seed": "#DC5BB8",
-  "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "seed": "#0D1AD9",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
