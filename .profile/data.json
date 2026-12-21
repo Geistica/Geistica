@@ -1,10 +1,14 @@
 {
- "key": "23b8cf65",
+ "key": "f56fa38c",
  "stars": 0,
- "contributions": 4,
- "repos": 3,
+ "contributions": 9,
+ "repos": 4,
  "followers": 1,
  "languages": [
+  [
+   "Python",
+   184271
+  ],
   [
    "C#",
    62045
@@ -100,7 +104,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 21,
     "today": true
    },
@@ -112,11 +116,27 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 1
  },
  "pins": [],
  "all": [
+  {
+   "name": "WheresMyBrick",
+   "url": "https://github.com/Geistica/WheresMyBrick",
+   "text": "Find every page of a LEGO instruction manual that uses a certain piece. Desktop app (Python).",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "instructions",
+    "lego",
+    "opencv",
+    "pdf",
+    "python",
+    "tkinter"
+   ]
+  },
   {
    "name": "Geistica",
    "url": "https://github.com/Geistica/Geistica",
